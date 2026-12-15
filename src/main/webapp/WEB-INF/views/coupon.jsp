@@ -3,6 +3,7 @@
 <%@ taglib prefix="fmt" uri="jakarta.tags.fmt" %>
 <%@ taglib prefix="fn" uri="jakarta.tags.functions" %>
 <c:set var="couponNumber" value="${requestScope.couponNumber}"/>
+<c:set var="count" value="${requestScope.count}"/>
 <!DOCTYPE html>
 <html>
 	<head>
@@ -11,7 +12,10 @@
 	</head>
 	<body>
 		<div>
-			<h1>쿠폰번호는 <c:out value="${couponNumber}"/>입니다.</h1>
+			<h1>
+				쿠폰번호는 <c:out value="${couponNumber}"/>입니다.
+				(생성횟수 : <c:out value="${count}"/> 회)
+			</h1>
 		</div>
 	</body>
 </html>
